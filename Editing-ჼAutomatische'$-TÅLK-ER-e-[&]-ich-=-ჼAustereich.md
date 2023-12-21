@@ -1,3 +1,5 @@
+https://github.com/aibolem/SemanticDictionary_austereich
+
 Vie jag komm på, Adlers Nest & Att Rädda NUTS boimer, challenge för mig, 'ensim boymler', ÄVANTüRwvester & Ancien gynekolog mm.
 
 här e kodet för att tålka vad som hellst! juu das gehns ej jet nå Sumerul, men för moderna språket det e gott!
