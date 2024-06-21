@@ -1,3 +1,8 @@
 Personajer av STAR WÅRDS:
 ©ASJ
-![NINNA (2)](https://github.com/barionleg/db/assets/102619282/b5cdc504-673a-4021-a64c-e51febe0bee8)
+![image](https://github.com/barionleg/db/assets/102619282/ff81e503-4e2e-44b8-99e7-b781d12a6360)
+WIPE WITH WATER AND SHE DISAPPEARS!
+MOUILLEZ MOI JE DISPARAIS.
+BAÑAME Y ME VERAS TRASPARENTE.
+SCOMPARE
+BAGNANDOLO. WET ME AND I WILL DISAPPEAR!
