@@ -10,6 +10,3 @@ innehåller
 ![image](https://github.com/barionleg/db/assets/102619282/067006a5-b37b-4132-8eee-eaa366dff519)
 ![image](https://github.com/barionleg/db/assets/102619282/02312a42-80b7-47e3-aaef-47f6a84a8cce)
 
-Personajer av STAR WÅRDS:
-©ASJ
-![NINNA (2)](https://github.com/barionleg/db/assets/102619282/b5cdc504-673a-4021-a64c-e51febe0bee8)
