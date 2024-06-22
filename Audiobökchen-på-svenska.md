@@ -15,6 +15,9 @@ https://soundcloud.com/irakli-bardavelidze-7-28/inledande-kvatraen
 
 https://soundcloud.com/irakli-bardavelidze-7-28/beraettelse-om-rostevan
 
+![5_kungen_och_riddaren](https://github.com/barionleg/db/assets/102619282/0f388a99-007c-4e00-bbed-826a6f1c5eeb)
+
+https://soundcloud.com/irakli-bardavelidze-7-28/5_kungen_sag_riddaren
 
 INNEHÅLL
 
