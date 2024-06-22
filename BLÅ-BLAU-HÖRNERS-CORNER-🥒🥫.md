@@ -1,7 +1,9 @@
 https://aibolem.github.io/periodic-table-1/packages/index.html
 # BLÅ BLAU HÖRNERS CORNER 
-# NEW VISION OF PERIODIC 🖼 TABLE / MAP OF GALAXYS 🌌 by CYCLE 🗯 STAR WÅRDS [STAR WORDS]
+Welcome to the Aibolœm мелодия АйбоЛიт¶
 
+# NEW VISION OF PERIODIC 🖼 TABLE / MAP OF GALAXYS 🌌 by CYCLE 🗯 STAR WÅRDS [STAR WORDS]
+![image](https://github.com/barionleg/db/assets/102619282/9c1a50b4-20d0-4647-a483-916a88b5f87c)
 ![image](https://github.com/barionleg/db/assets/102619282/79044275-5500-4bae-b4ca-eafb3535ab41)
 
 # REPOSITORIES
