@@ -1,3 +1,25 @@
+www.fb.me/Georgien.fr POEM MAN i PANTER SKINN, eller MAN i TIGERS HUD, så väl MAN i TigerJackan
+
+på det automatiskt tålkat webbsidan du kan översätta Poemet till välda språk och lyssna lokalt av TTS = Text TO SPEECH engine, förinstallerad röst på dit datorn. Det bara välja språket högsst upp, efter översättningen pågår dra ner sida till slutet, för att se det webbsidan blev komplett översätt. 
+Då kan du hitta Play button och börja att lyssna berättelsen med Artificial Röstet, men då Poemet bli ett typ 📖 Roman, självklart utan ryfman ...
+Just nu när jag skaffar Audiobökcher med svenska TTS Röst Annika, vilket läser upp hela textet i delar och det tar viss tid självklart!
+Jag har flera vänner vilka är proffs fylologer, historiker och jurnalister, med vilka jag sklle vilja gärna tålka Poemet från georgiska till det svenska, med ryffman och som det ske, men ingen av de kunde komma föbi, då det stora mängder av arbete jag hinner ej själv, appro på i Frankriket, men jag gjört mitt besta för att nöjas av det schedevret av Sotta eller Sjuåtta Rustaveli, vie det stävat vid Soviet Tiden, men i verklighet, allt är anerlunda och av mig var hittad i Sverige flera länkar till det Leonardo Da Vinci Epoch, med konkrett anknyttningar men jag blev tvungen att äkka i väg och stanna i Paris, då blev vi skilld och projektet blev nedsomnat för flera året, men nu hittar jag lusst för att driva det igen!
+
+Här finns exemplet på georgiska, då lyssnar du i orginalet första två vers av poem med automatiska georgiska röstet Eka och femte och sjätte vers av automatiska röst av Giorgi. 
+
+*föreläsningen av 1 och 2 vers av EKArösstet för att nå poemaroma på orginalspråket ... kvinligt variant.*
+
+![exempeln_pa_georgiska](https://github.com/barionleg/db/assets/102619282/d33af939-d46c-41f6-8092-506bba8af0f4)
+
+https://soundcloud.com/irakli-bardavelidze-7-28/exempeln_pa_georgiska
+
+*föreläsningen av 5 och 6 ver av Giorgiröstet för att nå poemaroma på orginalspråket ... manligt variant.*
+
+![exempeln_pa_georgiska_2](https://github.com/barionleg/db/assets/102619282/3d593ad2-18fb-4767-8e68-4aef41d1d2e9)
+
+https://soundcloud.com/irakli-bardavelidze-7-28/exempeln_pa_georgiska_2
+
+# FÖRORD PÅ SVENSKA
 
 ![1_forord](https://github.com/barionleg/db/assets/102619282/203ea082-12e1-4dea-be03-c24eff4cc001)
 
