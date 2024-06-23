@@ -43,6 +43,10 @@ https://soundcloud.com/irakli-bardavelidze-7-28/beraettelse-om-rostevan
 
 https://soundcloud.com/irakli-bardavelidze-7-28/5_kungen_sag_riddaren
 
+![AVTHANDILS_BREV_TSV](https://github.com/barionleg/db/assets/102619282/c9d5907b-29dc-4648-a074-7c574166c370)
+
+https://soundcloud.com/irakli-bardavelidze-7-28/AVTHANDILS_BREV_TSV
+
 INNEHÅLL
 
 Observera att ett Kung betyder en kund av bök RubliCering i ღRubLiJA.
