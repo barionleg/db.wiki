@@ -45,7 +45,7 @@ https://soundcloud.com/irakli-bardavelidze-7-28/5_kungen_sag_riddaren
 
 ![6_AVTHANDILS_BREV_TSV](https://github.com/barionleg/db/assets/102619282/c9d5907b-29dc-4648-a074-7c574166c370)
 
-https://soundcloud.com/irakli-bardavelidze-7-28/AVTHANDILS_BREV_TSV
+https://soundcloud.com/irakli-bardavelidze-7-28/6_avthandils_brev_tsv
 
 INNEHÅLL
 
