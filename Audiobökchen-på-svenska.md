@@ -59,6 +59,14 @@ https://soundcloud.com/irakli-bardavelidze-7-28/5_kungen_sag_riddaren
 
 https://soundcloud.com/irakli-bardavelidze-7-28/6_avthandils_brev_tsv
 
+![7_AVTHANDIL_UPPSTALLER_I_QUEST_OF_TARIEL](https://github.com/barionleg/db/assets/102619282/5c5b3d51-313b-4962-bf37-09bd6e1476cf)
+
+https://soundcloud.com/irakli-bardavelidze-7-28/7_avthandil_uppstaller_i_quest_of_tariel
+
+![8_tariel_berattar_hans_saga_nar_han_forsta_betalde_den_for_avthandil](https://github.com/barionleg/db/assets/102619282/8caa1901-3f5e-4460-a714-fb4f5fa86034)
+
+https://soundcloud.com/irakli-bardavelidze-7-28/8_tariel_berattar_hans_saga_nar_han_forsta_betalde_den_for_avthandil
+
 INNEHÅLL
 
 Observera att ett Kung betyder en kund av bök RubliCering i ღRubLiJA.
