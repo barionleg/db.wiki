@@ -8,7 +8,7 @@ https://barionleg.github.io/db/asia/mps/mps02.html
 
 index html
 
-# Mannen i panterns hud av Shot'ha Rust'haveli översatt av Marjory Scott Wardrop [1912], MAN i TigerJackan 🐯 med Hud Artificiell, by IBMl
+# Mannen i panterns hud av Shot'ha Rust'haveli översatt av Marjory Scott Wardrop [1912], MAN i TigerJackan 🐯 med Hud Artificiell, by I.B.M.l. ÅÄA kodbök 📴 av IRAKLI BARDAVELID3Э€ 🌐 мерич ⚔ løv|oVI© 🛸 
 
 https://barionleg.github.io/db/asia/mps/index.html
 
