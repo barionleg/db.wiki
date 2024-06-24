@@ -1,4 +1,5 @@
-Welcome to the db wiki!
+[Welcome to the db wiki!
+](https://github.com/barionleg/db/wiki)
 
 *1 january 1923 NOTICE OF ATTRIBUTION HARWARD, нÅ₽ВАРД, sovie нÅ₽ВАРg, нÅRВА℞d enligt ©тAЯRД ВÅРg'$ STAR WORDS by Bondy©тRANSLIT*
 
