@@ -1,3 +1,6 @@
+[Welkom to BLÅ BLAU HÖRNERS CORNER 🥒🥫 wiki!
+](https://github.com/aibolem/periodic-table-1)
+
 https://aibolem.github.io/periodic-table-1/packages/index.html
 # BLÅ BLAU HÖRNERS CORNER 
 Welcome to the Aibolœm мелодия АйбоЛიт¶
