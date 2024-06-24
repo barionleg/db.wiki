@@ -1,6 +1,16 @@
 www.fb.me/Georgien.fr POEM MAN i PANTER SKINN, eller MAN i TIGERS HUD, så väl MAN i TigerJackan
 
+# INNEHÅLL
+
 https://barionleg.github.io/db/asia/mps/mps02.html
+
+![II_8_db](https://github.com/barionleg/db/assets/102619282/4c19446c-9b81-4626-9979-82cb48a7cd1d)
+
+index html
+
+# Mannen i panterns hud av Shot'ha Rust'haveli översatt av Marjory Scott Wardrop [1912], MAN i TigerJackan 🐯 med Hud Artificiell, by IBMl
+
+https://barionleg.github.io/db/asia/mps/index.html
 
 på det automatiskt tålkat webbsidan du kan översätta Poemet till välda språk och lyssna lokalt av TTS = Text TO SPEECH engine, förinstallerad röst på dit datorn. Det bara välja språket högsst upp, efter översättningen pågår dra ner sida till slutet, för att se det webbsidan blev komplett översätt. 
 Då kan du hitta Play button och börja att lyssna berättelsen med Artificial Röstet, men då Poemet bli ett typ 📖 Roman, självklart utan ryfman ...
