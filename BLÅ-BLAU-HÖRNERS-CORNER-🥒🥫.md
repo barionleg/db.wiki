@@ -2,7 +2,7 @@
 ](https://github.com/aibolem/periodic-table-1)
 
 https://aibolem.github.io/periodic-table-1/packages/index.html
-# BLÅ BLAU HÖRNERS CORNER 
+# BLÅ BLAU HÖRNERS CORNER 🥒🥫
 Welcome to the Aibolœm мелодия АйбоЛიт¶
 
 # NEW VISION OF PERIODIC 🖼 TABLE / MAP OF GALAXYS 🌌 by CYCLE 🗯 STAR WÅRDS [STAR WORDS]
