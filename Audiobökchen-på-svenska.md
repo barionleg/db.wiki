@@ -2,6 +2,10 @@ www.fb.me/Georgien.fr POEM MAN i PANTER SKINN, eller MAN i TIGERS HUD, så väl 
 
 ## *Audiobökchen på svenska*
 
+🌖 gitbök länken: https://c-omrubousdersunion-ge-r.gitbook.io/man-in-the-panthers-skin/
+
+composersunion.ge@musician.org  
+
 # INNEHÅLL D'"''"BAR 🎰 ©°*
 
 https://barionleg.github.io/db/asia/mps/mps02.html
