@@ -1,8 +1,8 @@
-www.fb.me/Georgien.fr POEM MAN i PANTER SKINN, eller MAN i TIGERS HUD, så väl MAN i TigerJackan
+www.fb.me/Georgien.fr POEM MAN i PANTER SKINN, eller MAN i TIGERS HUD, så väl MAN i TigerJackan 🐯🧥 🅰RTifizchell 🎨💤🔦🏝                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
 
 ## *Audiobökchen på svenska*
 
-# INNEHÅLL
+# INNEHÅLL D'"''"BAR 🎰 ©°*
 
 https://barionleg.github.io/db/asia/mps/mps02.html
 
