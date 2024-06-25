@@ -30,6 +30,8 @@ Han som skappat det galaxet med sitt makt och kraft igenom,
 Gav till mannen, gått det landet, fullt med oberäknad färger, 
 och vid sluttet av det ära länk han varje Kung och Jarler.
 
+*skriven av I.B.м.l. vid Tjugofemte Juni av TjugoTjugofyra, morgonen vid 🕳 tisdagen i Parishjärnan.*
+
 [index html](https://c-omrubousdersunion-ge-r.gitbook.io/man-in-the-panthers-skin/)
 
 # Mannen i panterns hud av Shot'ha Rust'haveli översatt av Marjory Scott Wardrop [1912], MAN i TigerJackan 🐯 med Hud Artificiell, by I.B.M.l. ÅÄA kodbök 📴 av IRAKLI BARDAVELID3Э€ 🌐 мерич ⚔ løv|oVI© 🛸 
