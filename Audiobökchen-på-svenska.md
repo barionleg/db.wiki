@@ -31,9 +31,9 @@ https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
 
 På svenska bli det: 
 
-Han som skappat det galaxet med sitt makt och kraft igenom, 
+Han som skappat det himlavalvet med sitt makt och kraft igenom, 
 
-Övanpå är med mäktigt själlen oss vidarkommit allt levanden. 
+från höjden är med mäktigt själlen oss vidarkommit åt levanden. 
 
 Gav till mannen, gått det landet, fullt med oberäknad färger, 
 
