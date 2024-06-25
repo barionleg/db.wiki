@@ -12,6 +12,8 @@ https://barionleg.github.io/db/asia/mps/mps02.html
 
 ![II_8_db](https://github.com/barionleg/db/assets/102619282/4c19446c-9b81-4626-9979-82cb48a7cd1d)
 
+![vephistkaosani](https://github.com/barionleg/db/assets/102619282/f6e11963-6bd1-4428-b07d-3f08a2502410)
+
 på georgiska: https://soundcloud.com/irakli-bardavelidze-7-28/vephistkaosani
 
 რომელმან შექმნა სამყარო ძალითა მით ძლიერითა, 
@@ -20,6 +22,7 @@ på georgiska: https://soundcloud.com/irakli-bardavelidze-7-28/vephistkaosani
 და მისგან არს ყოვლი ხელმწიფე სახითა მის მიერითა.
 
 TÅLK☎i.ჼ჻ 
+![man_i_tigernjackan_med_hudd_art](https://github.com/barionleg/db/assets/102619282/4d9a7e1c-6c47-4c25-8072-f777ca0a41a4)
 
 https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
 
