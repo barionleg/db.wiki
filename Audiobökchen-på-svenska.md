@@ -17,8 +17,11 @@ https://barionleg.github.io/db/asia/mps/mps02.html
 på georgiska: https://soundcloud.com/irakli-bardavelidze-7-28/vephistkaosani
 
 რომელმან შექმნა სამყარო ძალითა მით ძლიერითა, 
+
 ზეგარდმო არსნი სულითა ყვნა ზეცით მონაბერითა, 
+
 ჩვენ, კაცთა, მოგვცა ქვეყანა, გვაქვს უთვალავი ფერითა, 
+
 და მისგან არს ყოვლი ხელმწიფე სახითა მის მიერითა.
 
 TÅLK☎i.ჼ჻ 
@@ -29,8 +32,11 @@ https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
 På svenska bli det: 
 
 Han som skappat det galaxet med sitt makt och kraft igenom, 
+
 Övanpå är med mäktigt själlen oss vidarkommit allt levanden. 
+
 Gav till mannen, gått det landet, fullt med oberäknad färger, 
+
 och vid sluttet av det ära länk han varje Kung och Jarler.
 
 *skriven av I.B.м.l. vid Tjugofemte Juni av TjugoTjugofyra, morgonen vid 🕳 tisdagen i Parishjärnan.*
