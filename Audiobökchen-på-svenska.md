@@ -12,7 +12,25 @@ https://barionleg.github.io/db/asia/mps/mps02.html
 
 ![II_8_db](https://github.com/barionleg/db/assets/102619282/4c19446c-9b81-4626-9979-82cb48a7cd1d)
 
-index html
+på georgiska: https://soundcloud.com/irakli-bardavelidze-7-28/vephistkaosani
+
+რომელმან შექმნა სამყარო ძალითა მით ძლიერითა, 
+ზეგარდმო არსნი სულითა ყვნა ზეცით მონაბერითა, 
+ჩვენ, კაცთა, მოგვცა ქვეყანა, გვაქვს უთვალავი ფერითა, 
+და მისგან არს ყოვლი ხელმწიფე სახითა მის მიერითა.
+
+TÅLK☎i.ჼ჻ 
+
+https://soundcloud.com/irakli-bardavelidze-7-28/man_i_tigernjackan_med_hudd_art
+
+På svenska bli det: 
+
+Han som skappat det galaxet med sitt makt och kraft igenom, 
+Övanpå är med mäktigt själlen oss vidarkommit allt levanden. 
+Gav till mannen, gått det landet, fullt med oberäknad färger, 
+och vid sluttet av det ära länk han varje Kung och Jarler.
+
+[index html](https://c-omrubousdersunion-ge-r.gitbook.io/man-in-the-panthers-skin/)
 
 # Mannen i panterns hud av Shot'ha Rust'haveli översatt av Marjory Scott Wardrop [1912], MAN i TigerJackan 🐯 med Hud Artificiell, by I.B.M.l. ÅÄA kodbök 📴 av IRAKLI BARDAVELID3Э€ 🌐 мерич ⚔ løv|oVI© 🛸 
 
