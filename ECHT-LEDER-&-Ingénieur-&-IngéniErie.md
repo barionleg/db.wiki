@@ -15,3 +15,5 @@ http://ftp.usf.edu/pub/ftp.monash.edu.au/pub/nihongo/
 http://ftp.usf.edu/pub/ftp.monash.edu.au/pub/nihongo/#win_r
 
 http://ftp.usf.edu/pub/ftp.monash.edu.au/pub/nihongo/00MIRRORS.html
+
+The Monash Nihongo ftp Archive
