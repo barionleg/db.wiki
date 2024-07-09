@@ -1,3 +1,11 @@
+how we arrived here: ftp server of monash edu nihongo?
+
+https://github.com/sarra831/EasyOCR/blob/master/scripts/generate-ja.rb
+
+https://www.jaided.ai/easyocr/
+
+
+
 https://www.ebi.ac.uk/
 
 https://www.ebi.ac.uk/eva/?Study-Browser&browserType=sgv
