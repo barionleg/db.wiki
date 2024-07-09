@@ -25,3 +25,7 @@ http://ftp.usf.edu/pub/ftp.monash.edu.au/pub/nihongo/#win_r
 http://ftp.usf.edu/pub/ftp.monash.edu.au/pub/nihongo/00MIRRORS.html
 
 The Monash Nihongo ftp Archive
+
+https://www.monash.edu/search?query=nihongo
+
+![IMG_1893](https://github.com/barionleg/db/assets/102619282/a5f0aa65-da12-4286-b2b9-fbf5c831d46e)
