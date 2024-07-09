@@ -7,3 +7,11 @@ https://www.ebi.ac.uk/eva/?Study-Browser&browserType=sgv
 ![image](https://github.com/barionleg/db/assets/102619282/e0440d85-a67a-4adf-9f05-3cd80c744ead)
 
 ![image](https://github.com/barionleg/db/assets/102619282/0086c831-b547-4cef-a953-07ffd19673f9)
+
+![image](https://github.com/barionleg/db/assets/102619282/7c81bc92-b84c-4c9f-b1f0-bf8b65cb4c0f)
+
+http://ftp.usf.edu/pub/ftp.monash.edu.au/pub/nihongo/
+
+http://ftp.usf.edu/pub/ftp.monash.edu.au/pub/nihongo/#win_r
+
+http://ftp.usf.edu/pub/ftp.monash.edu.au/pub/nihongo/00MIRRORS.html
