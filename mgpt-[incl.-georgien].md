@@ -39,3 +39,13 @@ Final perplexity for this model on validation is 16.85.
 Chart of the training loss and perplexity:
 
 ![image](https://github.com/user-attachments/assets/7e34a9da-9cc4-4a0d-b05a-35b8a9e2d19a)
+
+https://cloud.ru/marketplace/products/mgpt-xl-monolingual-models
+
+![image](https://github.com/user-attachments/assets/85beadae-f0a8-4f34-9f43-f015d87ae912)
+![image](https://github.com/user-attachments/assets/53c3d13f-5450-4311-ab0c-e8dc63651ee4)
+![image](https://github.com/user-attachments/assets/00e56c6b-55c8-4d6c-b3bd-92b24c7f244c)
+![image](https://github.com/user-attachments/assets/8b036917-3b02-4859-ad5f-8d5779f61839)
+MATRIXAR MATRICES
+
+![image](https://github.com/user-attachments/assets/a332c7f3-0150-4bc2-aec7-add6349483be)
