@@ -21,4 +21,18 @@ author,quote
 ალბერტ აინშტაინი,განსხვავება გენიასა და სულელობაში: გენიას გააჩნია თავისი საზღვრები.
 ალბერტ აინშტაინი,გარემო ყველაფერია რაც ჩემში არაა.
 ალბერტ აინშტაინი,მეცნიერი საწყალი ფილოსოფოსია.
-ალბერტ აინშტაინი,ცოდნის ერთადერთი წყარო გამოცდილებაა.
+ალბერტ აინშტაინი,ცოდნის ერთადერთი წყარო გამოცდილებაა * ̶გ̶ა̶მ̶ო̶ც̶დ̶ი̶ლ̶ე̶ბ̶ა̶ა̶    d'bARgÄni [dbA℞ჹeჼიბ]
+
+
+# [Welcome to the ABC ან ბან ცან  wiki!
+](https://github.com/aibolem/abc/wiki/)
+
+https://aibolem.github.io/abc/src/index.html
+
+![image](https://github.com/user-attachments/assets/d04a7f05-51f5-425e-8204-fe1d3a7d9598)
+
+
+[nano.anbani.ge](https://nano.anbani.ge/)
+
+
+ი.ბ.
